@@ -1,0 +1,34 @@
+:root {
+  /* Paleta oficial extraída da logo da Funerária Vale das Araucárias */
+  --bg-cream: #ffffff;
+  --bg-surface: #f5f7f6;
+  --bg-muted: #ebf0ee;
+  --bg-deep: #004741;
+  --bg-deep-elevated: #005c54;
+
+  --text-primary: #14201f;
+  --text-secondary: #4c5c5a;
+  --text-muted: #6c7c7a;
+  --text-on-deep: #ffffff;
+  --text-on-deep-muted: #cde0dd;
+
+  --accent-bronze: #d98245;
+  --accent-bronze-hover: #c06d33;
+  --accent-green: #469a86;
+
+  --border-hairline: rgba(0, 71, 65, 0.12);
+  --border-strong: rgba(0, 71, 65, 0.24);
+  --border-on-deep: rgba(255, 255, 255, 0.18);
+
+  --focus-ring: #004741;
+  --shadow-soft: 0 2px 12px rgba(0, 40, 36, 0.06);
+
+  --font-display: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-sans: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  --container-max: 100%;
+}
